@@ -100,4 +100,5 @@ Issues and pull requests are welcome, especially new language handlers and heade
 
 ## License
 
-Add a license of your choice (MIT is a common default).
+[![License: MIT](https://shields.io)](https://opensource.org)
+
